@@ -1,43 +1,59 @@
-# AI Traffic Violation Detection System
+# 🚦 AI Traffic Violation Detection System
 
-## Overview
-This project presents an AI-powered traffic violation detection system designed to automatically analyze video footage and identify traffic rule violations. The system integrates deep learning-based object detection with optical character recognition (OCR) to detect vehicles, identify violations, and extract license plate information.
-
----
-
-## Features
-- Vehicle detection using YOLOv8
-- Traffic violation identification (e.g., red light violation, helmet detection)
-- License plate detection
-- OCR-based number plate recognition
-- Video upload and processing
-- Structured output generation (CSV/database)
-- Scalable architecture for real-time applications
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Flask](https://img.shields.io/badge/Flask-Web%20Framework-green)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Object%20Detection-red)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
 ---
 
-## Technology Stack
+## 📌 Overview
+
+This project presents an **AI-powered Traffic Violation Detection System** that automatically analyzes video footage to detect traffic rule violations and extract license plate information.
+
+It combines **deep learning (YOLOv8)** with **OCR techniques** to build a scalable and real-time capable intelligent traffic monitoring system.
+
+---
+
+## 🚀 Features
+
+* 🚗 Vehicle detection using YOLOv8
+* 🚦 Traffic violation detection (red light, helmet detection)
+* 🔢 License plate detection
+* 🧠 OCR-based number plate recognition
+* 📹 Video upload & processing
+* 📊 Structured output generation (CSV / database)
+* ⚡ Scalable for real-time applications
+
+---
+
+## 🛠️ Tech Stack
 
 ### Backend
-- Python
-- Flask
 
-### Computer Vision and AI
-- YOLOv8 (Ultralytics)
-- OpenCV
-- EasyOCR or Tesseract OCR
+* Python
+* Flask
+
+### AI & Computer Vision
+
+* YOLOv8 (Ultralytics)
+* OpenCV
+* EasyOCR / Tesseract OCR
 
 ### Frontend
-- HTML
-- CSS
+
+* HTML
+* CSS
 
 ### Data Storage
-- CSV / SQLite
+
+* CSV / SQLite
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
+```bash
 AI-Traffic-Violation-Detection-System/
 │
 ├── app.py
@@ -47,96 +63,91 @@ AI-Traffic-Violation-Detection-System/
 ├── README.md
 │
 ├── models/
-│   ├── license_plate_detector.pt
-│   ├── yolov8_person_vehicle.pt
-│   ├── yolov8_signals.pt
-│   └── yolov8m.pt
-│
 ├── static/
-│   ├── uploads/
-│   └── detected/
-│
 ├── outputs/
-│   ├── annotated_images/
-│   ├── annotated_videos/
-│   └── evidence/
-│
 ├── logs/
-│   └── violations.csv
-│
 ├── templates/
-│   ├── index.html
-│   └── results.html
-│
 └── .gitignore
+```
 
 ---
 
-## Installation
+## ⚙️ Installation
 
-Clone the repository:
-
+```bash
 git clone https://github.com/gunatejakp/AI-Traffic-Violation-Detection-System.git
 cd AI-Traffic-Violation-Detection-System
-
-Install dependencies:
 pip install -r requirements.txt
+```
 
 ---
 
-## Usage
+## ▶️ Usage
 
-Run detection on a video file:
+### Run Detection Script
+
+```bash
 python detect.py --source static/uploads/video.mp4
+```
 
-Run the web application:
+### Run Web Application
+
+```bash
 python app.py
+```
 
-Access the application at:
+👉 Open in browser:
 http://127.0.0.1:5000/
 
 ---
 
-## Workflow
+## 🔄 Workflow
 
 1. Upload video input
-2. Perform vehicle detection using YOLOv8
+2. Detect vehicles using YOLOv8
 3. Identify traffic violations
-4. Detect and extract license plate regions
-5. Apply OCR to recognize text
-6. Store results in structured format
-7. Display results via interface
+4. Extract license plate regions
+5. Perform OCR recognition
+6. Store structured results
+7. Display output via web interface
 
 ---
 
-## Output
+## 📊 Output
 
-- Processed video with annotations
-- CSV file containing:
-  - Vehicle type
-  - Violation type
-  - License plate number
-  - Timestamp
+* Annotated video with detected violations
+* CSV file containing:
 
----
-
-## Future Enhancements
-
-- Integration with law enforcement databases
-- Real-time CCTV feed processing
-- Deployment on cloud platforms (AWS, GCP)
-- Mobile application integration
-- Advanced analytics dashboard
+  * Vehicle type
+  * Violation type
+  * License plate number
+  * Timestamp
 
 ---
 
-## Author
-Guna Teja Kudurupaka  
+## 🎯 Future Enhancements
+
+* 🚔 Integration with law enforcement systems
+* 📡 Real-time CCTV processing
+* ☁️ Cloud deployment (AWS / GCP)
+* 📱 Mobile app integration
+* 📈 Advanced analytics dashboard
+
+---
+
+## 📸 Demo (Recommended)
+
+👉 Add a demo video or screenshots here to showcase the system
+
+---
+
+## 👨‍💻 Author
+
+**Guna Teja Kudurupaka**
 M.Tech Software Engineering, VIT
 
 ---
 
-## License
-This project is intended for academic and research purposes.
+## 📄 License
 
-# AI-Traffic-Violation-Detection-System
+This project is intended for **academic and research purposes**.
