@@ -76,7 +76,7 @@ AI-Traffic-Violation-Detection-System/
 
 Clone the repository:
 
-git clone https://github.com/your-username/AI-Traffic-Violation-Detection-System.git
+git clone https://github.com/gunatejakp/AI-Traffic-Violation-Detection-System.git
 cd AI-Traffic-Violation-Detection-System
 
 Install dependencies:
